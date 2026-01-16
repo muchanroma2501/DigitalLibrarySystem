@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Query_3.sql" type="DatabaseScript" editBeforeRun="true" nameIsGenerated="true">
+    <script-file value="$PROJECT_DIR$/.idea/queries/Query_3.sql" />
+    <script-mode>FILE</script-mode>
+    <data-source id="23f9e1ff-65a1-4dc6-832d-90de0946a683" />
+    <method v="2" />
+  </configuration>
+</component>
